@@ -26,6 +26,7 @@ Sou estudante de **Engenharia de Software** e estou em constante evolução na �
 * SQL
 * python
 * Git & GitHub
+* API
 
 ---
 
